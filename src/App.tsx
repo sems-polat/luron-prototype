@@ -1,35 +1,46 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { Navigation } from './components/Navigation';
+import { Dashboard } from './components/Dashboard';
+import { LiveCalls } from './components/LiveCalls';
+import { Bookings } from './components/Bookings';
+import { Settings } from './components/Settings';
+import { CallSimulator } from './components/CallSimulator';
+import { useAppStore } from './store';
 
 function App() {
-  const [count, setCount] = useState(0)
+  const { selectedView, isCallSimulatorOpen, toggleCallSimulator } = useAppStore();
+
+  const renderMainContent = () => {
+    switch (selectedView) {
+      case 'dashboard':
+        return <Dashboard />;
+      case 'calls':
+        return <LiveCalls />;
+      case 'bookings':
+        return <Bookings />;
+      case 'settings':
+        return <Settings />;
+      default:
+        return <Dashboard />;
+    }
+  };
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div className="min-h-screen bg-gray-50 flex">
+      {/* Navigation Sidebar */}
+      <Navigation />
+      
+      {/* Main Content */}
+      <main className="flex-1 overflow-auto">
+        {renderMainContent()}
+      </main>
+
+      {/* Call Simulator Modal */}
+      <CallSimulator 
+        isOpen={isCallSimulatorOpen} 
+        onClose={toggleCallSimulator} 
+      />
+    </div>
+  );
 }
 
-export default App
+export default App;
