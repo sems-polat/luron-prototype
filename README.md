@@ -3,7 +3,7 @@
 **Name:** Sems Polat  
 **GitHub Username:** semspolat  
 **PRD Link:** [CS1060 Luron AI PRD](https://docs.google.com/document/d/your-prd-link)  
-**Deployed URL:** [Will be deployed to Vercel - URL available after deployment]
+**Deployed URL:** [(https://luron-prototype.vercel.app/)]
 
 ## Overview
 
