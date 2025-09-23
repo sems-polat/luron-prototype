@@ -38,32 +38,32 @@ Based on the PRD's personas (Sarah Martinez - Hotel Manager & Luis Fernández - 
 
 ### 🚀 Key Prototype Components
 
-#### 1. Call Simulator
-- **Purpose:** Demonstrates real AI interactions
-- **Features:**
-  - Random call scenarios in multiple languages
-  - Real-time conversation display
-  - Call duration tracking
-  - Transfer to human option
+#### 1. **Persona Switcher** (NEW!)
+- **Toggle between user roles:** Sarah (Manager) vs Luis (Receptionist)
+- **Different interfaces:** Tailored to each persona's needs
+- **Role-based permissions:** Demonstrates access control
 
-#### 2. Dashboard Analytics
-- **Metrics Tracked:**
-  - Total calls handled: 247
-  - Answer rate: 94.8%
-  - AI-generated bookings: 89
-  - Revenue generated: €45,670
-  - Customer satisfaction: 4.7/5
+#### 2. **Interactive Call Simulator**
+- **Real-time conversation display:** Customer + AI responses
+- **Multilingual scenarios:** French, German, English calls
+- **Dynamic outcomes:** Successful bookings vs transfers
+- **Live notifications:** Real-time updates during calls
 
-#### 3. Booking Management
-- **Room Types:** Standard, Deluxe, Family rooms
-- **Booking Sources:** AI Voice, Manual, Online
-- **Status Tracking:** Confirmed, Pending, Cancelled
-- **Special Requests:** Handled automatically by AI
+#### 3. **Dynamic Booking System**
+- **AI-generated bookings:** Created automatically from successful calls
+- **Real-time updates:** New bookings appear in the system
+- **Revenue tracking:** Live calculation of AI-generated revenue
+- **Booking sources:** Visual distinction between AI vs manual bookings
 
-#### 4. Multi-language Support
-- Primary languages: Spanish, English, French, German
-- Real-time language detection
-- Culturally appropriate responses
+#### 4. **Live Monitoring Dashboard**
+- **For Sarah (Manager):** Revenue metrics, AI performance, customer satisfaction
+- **For Luis (Receptionist):** Call monitoring, transfer alerts, workload reduction
+- **Real-time notifications:** Call started, booking created, transfer needed
+
+#### 5. **Complete User Journey**
+- **End-to-end flow:** Call simulation → AI conversation → Booking creation → Dashboard update
+- **Transfer handling:** Shows when human intervention is needed
+- **Performance analytics:** Demonstrates business value for both personas
 
 ## Technology Stack
 
@@ -110,43 +110,47 @@ npm run preview
 
 ## How to Use the Prototype
 
-### 1. Getting Started
-- The application opens to the Dashboard showing hotel performance metrics
+### 1. **Getting Started**
+- The application opens to Sarah's (Manager) Dashboard
+- **Switch personas** using the toggle in the header: "👩‍💼 Sarah (Manager)" ↔ "👨‍💼 Luis (Receptionist)"
 - Use the sidebar navigation to explore different sections
 
-### 2. Simulating Calls
+### 2. **Interactive Call Simulation**
 - Click "Simulate Call" button in the sidebar
-- Watch the AI handle different customer scenarios:
-  - Room booking inquiries
-  - General information requests
-  - Multilingual conversations
-- Observe real-time metrics updates
+- Watch the **real-time conversation** unfold:
+  - Customer speaks in their language (French, German, English)
+  - AI responds appropriately in the same language
+  - Call either completes as booking or transfers to human
+- **Live notifications** appear showing call progress
+- **Bookings automatically created** for successful calls
 
-### 3. Exploring Features
+### 3. **Persona-Specific Features**
 
-#### Dashboard (Manager View - Sarah)
-- View overall AI performance
-- Monitor revenue generation
-- Track customer satisfaction
-- Analyze language usage patterns
+#### 👩‍💼 **Sarah's Manager Dashboard**
+- **Real-time metrics:** Total calls, revenue, AI performance
+- **Live call monitoring:** See active conversations as they happen
+- **Dynamic booking updates:** New reservations appear automatically
+- **Performance analytics:** ROI tracking and success rates
 
-#### Live Calls (Receptionist View - Luis)
-- See active and recent calls
-- Monitor AI success rate
-- Handle transfer requests
-- Focus on in-person guests
+#### 👨‍💼 **Luis's Receptionist Interface**  
+- **Call monitoring:** Watch AI handle calls with minimal intervention needed
+- **Transfer alerts:** Get notified when human help is required
+- **Workload relief:** See 85% time savings from AI automation
+- **Activity feed:** Track all AI interactions and outcomes
 
-#### Bookings
-- Review AI-generated reservations
-- Manage pending confirmations
-- Check room availability
-- Handle special requests
+### 4. **Complete User Journey Demonstration**
+1. **Start call simulation** (any persona)
+2. **Watch real-time conversation** in multiple languages
+3. **See booking created** automatically for successful calls
+4. **Check dashboard updates** with new metrics
+5. **Switch between personas** to see different perspectives
+6. **Monitor transfer scenarios** when AI needs human help
 
-#### Settings
-- Configure AI agents
-- Manage language support
-- Review security settings
-- Check system integrations
+### 5. **Assignment Features**
+- **Settings page** contains assignment overview and persona explanations
+- **Role-based interfaces** demonstrate different user needs
+- **Real-time state management** shows dynamic prototype behavior
+- **Complete workflow** from call to booking to analytics
 
 ## Prototype Limitations & Future Enhancements
 
