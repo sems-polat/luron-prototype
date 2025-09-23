@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import type { Call, Booking, HotelStats, AIAgent, User } from './types';
+import { Call, Booking, HotelStats, AIAgent, User } from './types';
 
 interface AppState {
   // Current user and auth
@@ -72,7 +72,7 @@ const mockUser: User = {
   permissions: ['view_analytics', 'manage_bookings', 'configure_ai']
 };
 
-export const useAppStore = create<AppState>((set) => ({
+export const useAppStore = create<AppState>((set, get) => ({
   currentUser: mockUser,
   activeCalls: [],
   recentCalls: [],
